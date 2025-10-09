@@ -68,7 +68,7 @@ export default function ComponentsDemoPage() {
         "Just shipped a new feature that our users have been requesting! 🚀 The new dashboard provides better insights and analytics. Can't wait to see how it performs!",
       image:
         "https://images.unsplash.com/photo-1551288049-bebda4e38f71?w=500&h=300&fit=crop",
-      timestamp: new Date(Date.now() - 2 * 60 * 60 * 1000).toISOString(), // 2 hours ago
+      timestamp: "2024-01-15T10:30:00Z", // Fixed timestamp: 2 hours ago
       likes: 42,
       comments: 8,
       shares: 12,
@@ -86,7 +86,7 @@ export default function ComponentsDemoPage() {
       },
       content:
         "Working on some exciting new designs for our mobile app. The user experience improvements are going to be game-changing! 📱✨",
-      timestamp: new Date(Date.now() - 5 * 60 * 60 * 1000).toISOString(), // 5 hours ago
+      timestamp: "2024-01-15T07:30:00Z", // Fixed timestamp: 5 hours ago
       likes: 28,
       comments: 5,
       shares: 3,

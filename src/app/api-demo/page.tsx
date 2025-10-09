@@ -182,7 +182,7 @@ export default function ApiDemoPage() {
                             api.id === "hello"
                               ? { name: "World", message: "Hello!" }
                               : api.id === "time"
-                              ? { timestamp: Date.now() }
+                              ? { timestamp: 1705312200000 }
                               : {
                                   name: "John Doe",
                                   email: "john@example.com",

@@ -7,6 +7,7 @@ import {
   CardHeader,
   CardTitle,
 } from "@/components/ui/card";
+import { Label } from "@/components/ui/label";
 import { Tabs, TabsContent, TabsList, TabsTrigger } from "@/components/ui/tabs";
 import {
   Clock,
@@ -29,11 +30,11 @@ async function getServerData() {
     serverTime: new Date().toLocaleString(),
     environment: process.env.NODE_ENV || "development",
     version: "1.0.0",
-    uptime: Math.floor(Math.random() * 86400), // Random uptime in seconds
+    uptime: 72000, // Fixed uptime: 20 hours
     memoryUsage: {
-      used: Math.floor(Math.random() * 1000) + 500,
+      used: 1200,
       total: 2000,
-      percentage: Math.floor(Math.random() * 50) + 25,
+      percentage: 60,
     },
   };
 }
