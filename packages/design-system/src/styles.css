@@ -44,3 +44,14 @@
   --color-input: #262626;
   --color-ring: #d4d4d8;
 }
+
+/* Ensure base styles are applied */
+* {
+  border-color: var(--color-border);
+}
+
+body {
+  background-color: var(--color-background);
+  color: var(--color-foreground);
+  font-family: system-ui, -apple-system, sans-serif;
+}
