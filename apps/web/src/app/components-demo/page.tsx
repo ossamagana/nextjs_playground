@@ -14,8 +14,8 @@ import {
   CardHeader,
   CardTitle,
 } from "@/components/ui/card";
-import { Separator } from "@/components/ui/separator";
 import { UserCard } from "@/components/UserCard";
+import { Separator } from "design-system";
 
 export default function ComponentsDemoPage() {
   // Dati di esempio per i componenti
