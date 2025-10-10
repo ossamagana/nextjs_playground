@@ -98,7 +98,7 @@ export default function Home() {
             Esplora le Demo
           </h2>
 
-          <div className="grid grid-cols-1 md:grid-cols-2 gap-6">
+          <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
             <Card className="hover:shadow-lg transition-shadow">
               <CardHeader>
                 <CardTitle className="flex items-center space-x-2">
@@ -188,6 +188,30 @@ export default function Home() {
                   <Button className="w-full">
                     <Server className="mr-2 h-4 w-4" />
                     Vedi SSR
+                  </Button>
+                </Link>
+              </CardContent>
+            </Card>
+
+            <Card className="hover:shadow-lg transition-shadow">
+              <CardHeader>
+                <CardTitle className="flex items-center space-x-2">
+                  <Zap className="h-5 w-5" />
+                  <span>Client vs Server</span>
+                </CardTitle>
+                <CardDescription>
+                  Confronta Client Component e Server Component
+                </CardDescription>
+              </CardHeader>
+              <CardContent>
+                <p className="text-sm text-muted-foreground mb-4">
+                  Testa la differenza tra componenti client e server con un
+                  semplice counter.
+                </p>
+                <Link href="/counter-comparison">
+                  <Button className="w-full">
+                    <Zap className="mr-2 h-4 w-4" />
+                    Vedi Confronto
                   </Button>
                 </Link>
               </CardContent>
