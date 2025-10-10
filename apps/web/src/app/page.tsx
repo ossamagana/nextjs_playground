@@ -216,6 +216,30 @@ export default function Home() {
                 </Link>
               </CardContent>
             </Card>
+
+            <Card className="hover:shadow-lg transition-shadow">
+              <CardHeader>
+                <CardTitle className="flex items-center space-x-2">
+                  <Database className="h-5 w-5" />
+                  <span>API Layer</span>
+                </CardTitle>
+                <CardDescription>
+                  Backend for Frontend (BFF) e Data Layer
+                </CardDescription>
+              </CardHeader>
+              <CardContent>
+                <p className="text-sm text-muted-foreground mb-4">
+                  Architettura API layer con separazione delle responsabilità e
+                  business logic.
+                </p>
+                <Link href="/api-layer-demo">
+                  <Button className="w-full">
+                    <Database className="mr-2 h-4 w-4" />
+                    Vedi API Layer
+                  </Button>
+                </Link>
+              </CardContent>
+            </Card>
           </div>
         </div>
 
