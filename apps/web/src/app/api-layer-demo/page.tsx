@@ -1,18 +1,18 @@
 "use client";
 
-import { Button } from "@/components/ui/button";
-import {
-  Card,
-  CardContent,
-  CardDescription,
-  CardHeader,
-  CardTitle,
-} from "@/components/ui/card";
 import {
   businessLogicService,
   DashboardStats,
   UserAnalytics,
 } from "@nextjs-playground/api-layer";
+import {
+  Button,
+  Card,
+  CardContent,
+  CardDescription,
+  CardHeader,
+  CardTitle,
+} from "@nextjs-playground/design-system";
 import { useEffect, useState } from "react";
 
 export default function ApiLayerDemoPage() {

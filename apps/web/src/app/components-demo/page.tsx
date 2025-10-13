@@ -6,16 +6,16 @@ import {
   StatsCard,
   UsersStatsCard,
 } from "@/components/StatsCard";
-import { Badge } from "@/components/ui/badge";
+import { UserCard } from "@/components/UserCard";
 import {
+  Badge,
   Card,
   CardContent,
   CardDescription,
   CardHeader,
   CardTitle,
-} from "@/components/ui/card";
-import { UserCard } from "@/components/UserCard";
-import { Separator } from "design-system";
+  Separator,
+} from "@nextjs-playground/design-system";
 
 export default function ComponentsDemoPage() {
   // Dati di esempio per i componenti

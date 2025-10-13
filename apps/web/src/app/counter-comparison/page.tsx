@@ -1,11 +1,11 @@
-import { Button } from "@/components/ui/button";
 import {
+  Button,
   Card,
   CardContent,
   CardDescription,
   CardHeader,
   CardTitle,
-} from "@/components/ui/card";
+} from "@nextjs-playground/design-system";
 import { ArrowRight, Server, Zap } from "lucide-react";
 import Link from "next/link";
 

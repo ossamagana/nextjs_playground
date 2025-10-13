@@ -1,4 +1,4 @@
-import { Button } from "@/components/ui/button";
+import { Button } from "@nextjs-playground/design-system";
 import { redirect } from "next/navigation";
 
 interface ServerCounterPageProps {

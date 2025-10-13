@@ -38,7 +38,7 @@ import {
   TabsContent,
   TabsList,
   TabsTrigger,
-} from "design-system";
+} from "@nextjs-playground/design-system";
 
 export default function DesignSystemPage() {
   return (

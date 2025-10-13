@@ -1,36 +1,119 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# Next.js Playground - Refactorizzazione UI
 
-## Getting Started
+Questo progetto è stato completamente refactorizzato per utilizzare solo **Radix UI** e **Tailwind CSS**, rimuovendo completamente le dipendenze da **shadcn/ui**.
 
-First, run the development server:
+## 🎯 Migrazione completata
 
-```bash
-npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
+### **✅ Rimosso**
+
+- Package `design-system` con shadcn/ui
+- Dipendenze shadcn/ui
+- CSS del design system
+- Componenti UI locali duplicati
+
+### **✅ Creato**
+
+- Package `@nextjs-playground/design-system` con Radix UI + Tailwind
+- Package `@nextjs-playground/api-layer` per BFF e data layer
+- Componenti UI completamente personalizzati
+- Design system coerente e accessibile
+
+## 🏗️ Architettura attuale
+
+### **Packages**
+
+```
+packages/
+├── ui/                    # Componenti UI (Radix UI + Tailwind)
+├── api-layer/            # BFF e Data Layer
+└── ...
+
+apps/
+└── web/                  # Applicazione Next.js
 ```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+### **Componenti UI disponibili**
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+- Button, Card, Badge, Input, Label
+- Tabs, Alert Dialog, Avatar, Checkbox
+- Switch, Progress, Slider, Accordion
+- Alert, Dialog, Dropdown Menu, Radio Group
+- Separator
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+## 🚀 Utilizzo
 
-## Learn More
+```typescript
+// Import dai nuovi package
+import { Button, Card, CardContent } from "@nextjs-playground/design-system";
+import { businessLogicService } from "@nextjs-playground/api-layer";
 
-To learn more about Next.js, take a look at the following resources:
+// Esempio di utilizzo
+function MyComponent() {
+  return (
+    <Card>
+      <CardContent>
+        <Button variant="default" size="lg">
+          Click me
+        </Button>
+      </CardContent>
+    </Card>
+  );
+}
+```
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+## 🎨 Design System
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
+### **Colori**
 
-## Deploy on Vercel
+- **Primary**: Blue (600, 700)
+- **Secondary**: Gray (100, 200)
+- **Destructive**: Red (600, 700)
+- **Success**: Green (600, 700)
 
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
+### **Caratteristiche**
 
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+- **Accessibilità**: Radix UI garantisce conformità WCAG
+- **Performance**: Bundle JavaScript ottimizzato
+- **Flessibilità**: Controllo completo sui design tokens
+- **Type Safety**: TypeScript end-to-end
+
+## 📦 Scripts disponibili
+
+```bash
+# Sviluppo
+pnpm dev                    # Avvia l'app web
+pnpm dev:ui                 # Sviluppo package UI
+pnpm dev:api-layer         # Sviluppo API layer
+
+# Build
+pnpm build                  # Build dell'app web
+pnpm build:ui              # Build package UI
+pnpm build:api-layer      # Build API layer
+```
+
+## 🔄 Workflow di sviluppo
+
+1. **Modifica componenti UI**: `packages/ui/src/components/`
+2. **Build package**: `pnpm build:ui`
+3. **Test nell'app**: `pnpm dev`
+4. **Versioning**: Aggiorna versioni nei package.json
+
+## 🎯 Vantaggi della migrazione
+
+- **Performance**: Bundle più piccolo e veloce
+- **Manutenibilità**: Codice più pulito e semplice
+- **Flessibilità**: Controllo completo sui design tokens
+- **Accessibilità**: Componenti Radix UI completamente accessibili
+- **Scalabilità**: Architettura modulare e riutilizzabile
+
+## 📚 Documentazione
+
+- [UI Package](./packages/ui/README.md)
+- [API Layer Package](./packages/api-layer/README.md)
+
+## 🚨 Note importanti
+
+- **Node.js**: Richiede versione >= 18.18.0 per Next.js
+- **pnpm**: Package manager raccomandato per il workspace
+- **Tailwind CSS**: Configurato per includere i package UI
+- **TypeScript**: Configurazione ottimizzata per tutti i package

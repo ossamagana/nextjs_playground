@@ -1,6 +1,6 @@
 "use client";
 
-import { Button } from "@/components/ui/button";
+import { Button } from "@nextjs-playground/design-system";
 import { useState } from "react";
 
 export default function ClientAnimationsPage() {

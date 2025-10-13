@@ -7,8 +7,10 @@
     "build": "pnpm --filter web build",
     "start": "pnpm --filter web start",
     "lint": "pnpm --filter web lint",
-    "build:design-system": "pnpm --filter design-system build",
-    "dev:design-system": "pnpm --filter design-system dev"
+    "build:design-system": "pnpm --filter @nextjs-playground/design-system build",
+    "dev:design-system": "pnpm --filter @nextjs-playground/design-system dev",
+    "build:api-layer": "pnpm --filter @nextjs-playground/api-layer build",
+    "dev:api-layer": "pnpm --filter @nextjs-playground/api-layer dev"
   },
   "devDependencies": {
     "pnpm": "^9.0.0"

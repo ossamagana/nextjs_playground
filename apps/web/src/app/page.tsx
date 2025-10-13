@@ -6,7 +6,7 @@ import {
   CardDescription,
   CardHeader,
   CardTitle,
-} from "design-system";
+} from "@nextjs-playground/design-system";
 import {
   Code,
   Component,
