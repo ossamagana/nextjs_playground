@@ -13,6 +13,7 @@ import {
   Database,
   Globe,
   Palette,
+  Search,
   Server,
   Shield,
   Zap,
@@ -236,6 +237,30 @@ export default function Home() {
                   <Button className="w-full">
                     <Database className="mr-2 h-4 w-4" />
                     Vedi API Layer
+                  </Button>
+                </Link>
+              </CardContent>
+            </Card>
+
+            <Card className="hover:shadow-lg transition-shadow">
+              <CardHeader>
+                <CardTitle className="flex items-center space-x-2">
+                  <Search className="h-5 w-5" />
+                  <span>Ricerca con Query Params</span>
+                </CardTitle>
+                <CardDescription>
+                  Ricerca e filtri gestiti tramite URL
+                </CardDescription>
+              </CardHeader>
+              <CardContent>
+                <p className="text-sm text-muted-foreground mb-4">
+                  Sistema di ricerca con filtri e ordinamento gestito tramite
+                  query parameters.
+                </p>
+                <Link href="/search">
+                  <Button className="w-full">
+                    <Search className="mr-2 h-4 w-4" />
+                    Vai alla Ricerca
                   </Button>
                 </Link>
               </CardContent>
