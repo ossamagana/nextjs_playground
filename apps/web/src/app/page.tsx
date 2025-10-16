@@ -8,10 +8,12 @@ import {
   CardTitle,
 } from "@nextjs-playground/design-system";
 import {
+  BookOpen,
   Code,
   Component,
   Database,
   Globe,
+  Layout,
   Palette,
   Search,
   Server,
@@ -261,6 +263,54 @@ export default function Home() {
                   <Button className="w-full">
                     <Search className="mr-2 h-4 w-4" />
                     Vai alla Ricerca
+                  </Button>
+                </Link>
+              </CardContent>
+            </Card>
+
+            <Card className="hover:shadow-lg transition-shadow">
+              <CardHeader>
+                <CardTitle className="flex items-center space-x-2">
+                  <Layout className="h-5 w-5" />
+                  <span>Contentful Headless CMS</span>
+                </CardTitle>
+                <CardDescription>
+                  Pagine dinamiche guidate dal CMS
+                </CardDescription>
+              </CardHeader>
+              <CardContent>
+                <p className="text-sm text-muted-foreground mb-4">
+                  Architettura headless dove Contentful guida layout, componenti
+                  e contenuti.
+                </p>
+                <Link href="/cms-demo">
+                  <Button className="w-full">
+                    <Layout className="mr-2 h-4 w-4" />
+                    Vedi CMS Demo
+                  </Button>
+                </Link>
+              </CardContent>
+            </Card>
+
+            <Card className="hover:shadow-lg transition-shadow">
+              <CardHeader>
+                <CardTitle className="flex items-center space-x-2">
+                  <BookOpen className="h-5 w-5" />
+                  <span>Blog Posts (CMS)</span>
+                </CardTitle>
+                <CardDescription>
+                  Articoli gestiti da Contentful
+                </CardDescription>
+              </CardHeader>
+              <CardContent>
+                <p className="text-sm text-muted-foreground mb-4">
+                  I post del blog sono Content Type blogPage in Contentful,
+                  renderizzati tramite /cms/[slug].
+                </p>
+                <Link href="/cms-demo">
+                  <Button className="w-full" variant="outline">
+                    <BookOpen className="mr-2 h-4 w-4" />
+                    Vedi Setup CMS
                   </Button>
                 </Link>
               </CardContent>
